@@ -2,4 +2,4 @@
 ## Weekly progress
 ### Week 1 (September 10 - 16, 2017)
    *  #### Completed setting up of Github repository for this project
-*     #### Consulted course instructor for induction
+   *  #### Consulted course instructor for induction
