@@ -1,6 +1,3 @@
-Welcome to the TICN wiki!
-
-###Account Created on 18-07-2017 for TICN Assignments
-
-####installed ns3-dev and explored basic programs
-###learn to push by changing "READ.md" file
+# This is a Wiki for Assignment #FP1 in CS822
+## Weekly progress
+### Week 1 (September 10 - 16, 2017)
