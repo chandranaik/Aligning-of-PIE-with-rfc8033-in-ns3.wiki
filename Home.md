@@ -5,4 +5,4 @@
 - Consulted course instructor for induction
 
 ### Week 2 (September 17 - 23, 2017)
-- Reading the paper and noting down parameters used in he paper
+- Reading the paper and noting down parameters used in the paper
