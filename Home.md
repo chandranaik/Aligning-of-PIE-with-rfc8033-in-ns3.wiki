@@ -3,3 +3,6 @@
 ### Week 1 (September 10 - 16, 2017)
     - Completed setting up of Github repository for this project
     - Consulted course instructor for induction
+
+### Week 2 (September 17 - 23, 2017)
+- Reading the paper and noting down parameters used in he paper
