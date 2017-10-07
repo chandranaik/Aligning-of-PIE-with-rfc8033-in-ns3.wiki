@@ -6,3 +6,9 @@
 
 ### Week 2 (September 17 - 23, 2017)
 - Reading the paper and noting down parameters used in the paper
+### Week 3 (September 24 - 30, 2017)
+- Reading the paper and noting down parameters used in the paper
+
+### Week 4 (September 24 - 30, 2017)
+-Analzing /src/traffic-control/model/pie-queue-disc.cc code
+-Auto tuned drop probability
