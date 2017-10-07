@@ -11,5 +11,4 @@
 
 ### Week 4 (September 24 - 30, 2017)
  -Analzing /src/traffic-control/model/pie-queue-disc.cc code
-
  -Auto tuned drop probability
