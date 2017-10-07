@@ -10,5 +10,5 @@
 - Reading the paper and noting down parameters used in the paper
 
 ### Week 4 (September 24 - 30, 2017)
--Analzing /src/traffic-control/model/pie-queue-disc.cc code
--Auto tuned drop probability
+ -Analzing /src/traffic-control/model/pie-queue-disc.cc code
+ -Auto tuned drop probability
