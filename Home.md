@@ -13,3 +13,6 @@
  -Analzing /src/traffic-control/model/pie-queue-disc.cc code
 
  -Auto tuned drop probability
+### Week 5(October 09-14,2017)
+-src/traffic-control/model/pie-queue-disc.cc code
+Set:QDELAY_REF, MAX_BURST , DQ_THRESHOLD,T_UPDATE.
