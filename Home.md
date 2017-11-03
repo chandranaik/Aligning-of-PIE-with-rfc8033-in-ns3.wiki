@@ -10,12 +10,12 @@
 - Reading the paper and noting down parameters used in the paper
 
 ### Week 4 (September 24 - 30, 2017)
- -Analzing /src/traffic-control/model/pie-queue-disc.cc code
+ - Analzing /src/traffic-control/model/pie-queue-disc.cc code
 
- -Auto tuned drop probability
+ - Auto tuned drop probability
 ### Week 5(October 09-14,2017)
--src/traffic-control/model/pie-queue-disc.cc code
+- src/traffic-control/model/pie-queue-disc.cc code
 Set:QDELAY_REF, MAX_BURST , DQ_THRESHOLD,T_UPDATE.
 ### Week 5 and 6 (October 15-31,2017)
- -Updated pie-queue-disc.cc code
+ - Updated pie-queue-disc.cc code
 
